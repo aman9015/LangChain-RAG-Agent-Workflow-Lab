@@ -1,0 +1,1 @@
+Varanasi is a city in Uttar Pradesh, India, located on the banks of the Ganges. It is often used as a simple text source when learning LangChain document loaders. A TextLoader converts this file into a LangChain Document object, which can then be split into chunks, embedded, stored in a vector database, and retrieved for a RAG application.

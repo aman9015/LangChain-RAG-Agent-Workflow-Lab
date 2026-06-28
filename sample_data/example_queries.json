@@ -1,0 +1,7 @@
+[
+  {"question": "What is the refund window?", "expected_route": "billing"},
+  {"question": "I paid $49.99 12 days ago. Am I within the refund window?", "expected_route": "billing"},
+  {"question": "I cannot log in after resetting my password.", "expected_route": "technical"},
+  {"question": "Where is my order tracking link?", "expected_route": "orders"},
+  {"question": "Please delete my account.", "expected_route": "human_escalation"}
+]
